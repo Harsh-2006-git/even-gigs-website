@@ -36,8 +36,8 @@ export default function Footer() {
       className="w-full border-t border-[#2F2A85]/10 bg-white pt-9 pb-5"
     >
       <div className="w-full px-5 sm:px-8 lg:px-12">
-        <div className="grid w-full grid-cols-2 gap-x-6 gap-y-7 sm:grid-cols-3 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:gap-10">
-          <div className="col-span-2 sm:col-span-3 lg:col-span-1 border-b border-[#2F2A85]/10 pb-6 lg:border-b-0 lg:pb-0">
+        <div className="grid w-full grid-cols-1 gap-x-6 gap-y-6 md:grid-cols-3 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:gap-10">
+          <div className="md:col-span-3 lg:col-span-1">
             <BrandLogo />
 
             <p className="mt-2.5 max-w-sm font-inter text-[13.5px] sm:text-sm leading-relaxed text-[#5A5690]">
@@ -103,25 +103,17 @@ export default function Footer() {
           {FOOTER_COLUMNS.map((column) => (
             <div
               key={column.heading}
-              className={`lg:justify-self-center ${
-                column.heading === "Company" ? "col-span-2 sm:col-span-1" : ""
-              }`}
+              className="hidden md:block lg:justify-self-center"
             >
               <h3 className="font-inter text-[15px] font-semibold text-[#1D1A55]">
                 {column.heading}
               </h3>
-              <ul
-                className={`mt-2.5 gap-y-2 gap-x-6 ${
-                  column.heading === "Company"
-                    ? "grid grid-cols-2 sm:flex sm:flex-col sm:gap-1.5"
-                    : "flex flex-col sm:gap-1.5"
-                }`}
-              >
+              <ul className="mt-2.5 flex flex-col gap-1.5">
                 {column.links.map((link) => (
                   <li key={link.label}>
                     <Link
                       href={link.href}
-                      className="font-inter text-[13.5px] sm:text-sm text-[#5A5690] transition-colors hover:text-[#2F2A85]"
+                      className="font-inter text-sm text-[#5A5690] transition-colors hover:text-[#2F2A85]"
                     >
                       {link.label}
                     </Link>
@@ -132,7 +124,7 @@ export default function Footer() {
           ))}
         </div>
 
-        <div className="mt-7 border-t border-[#2F2A85]/10 pt-4 text-center">
+        <div className="mt-6 md:mt-7 border-t border-[#2F2A85]/10 pt-4 text-center">
           <p className="font-inter text-[13px] text-[#5A5690]">
             © 2026 Even Cargo. All Rights Reserved.
           </p>

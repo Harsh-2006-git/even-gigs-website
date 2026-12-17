@@ -245,37 +245,43 @@ export default function WhyEvenGigsPage() {
 
       <main>
         {/* Hero Section */}
-        <section className="relative w-full overflow-hidden bg-white py-12 lg:flex lg:min-h-[calc(100dvh-68px)] lg:items-center lg:py-10">
-          <div className="mx-auto grid w-full max-w-[1400px] grid-cols-1 items-center gap-12 px-5 sm:px-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12 lg:px-14">
+        <section className="relative w-full overflow-hidden bg-white py-7 sm:py-10 lg:flex lg:min-h-[calc(100dvh-68px)] lg:items-center lg:py-10 max-lg:min-h-[calc(100dvh-65px)] max-lg:flex max-lg:items-center">
+          <div className="mx-auto grid w-full max-w-[1400px] grid-cols-1 items-center gap-6 sm:gap-10 px-5 sm:px-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12 lg:px-14">
             {/* Left copy */}
-            <div className="flex flex-col items-start gap-5">
-              <span className="inline-flex items-center gap-2.5 rounded-full border-[1.5px] border-[#F5B800] bg-[#FAF5EB] px-4 py-1.5 font-inter text-xs sm:text-[13px] font-semibold tracking-[0.12em] text-[#2F2A85]">
-                <span className="h-2.5 w-2.5 rounded-full bg-[#F5B800]" />
+            <div className="flex flex-col items-start text-left gap-3 sm:gap-4 lg:gap-5">
+              <span className="inline-flex items-center gap-2 rounded-full border border-[#F5B800] bg-[#FAF5EB] px-3.5 py-1 sm:px-4 sm:py-1.5 font-inter text-[11px] sm:text-[13px] font-semibold tracking-[0.12em] text-[#2F2A85]">
+                <span className="h-2 w-2 rounded-full bg-[#F5B800]" />
                 WHY EVEN GIGS
               </span>
 
-              <p className="font-tiroDevanagariHindi text-[24px] sm:text-[30px] lg:text-[34px] text-[#5A5690]">
+              <p className="font-tiroDevanagariHindi text-[20px] sm:text-[28px] lg:text-[34px] text-[#5A5690]">
                 काम, बराबरी का।
               </p>
 
-              <h1 className="font-dMSerifDisplay text-[38px] leading-[1.12] sm:text-[48px] lg:text-[54px] xl:text-[62px] text-[#2F2A85]">
+              <h1 className="font-dMSerifDisplay font-normal text-[31px] leading-[1.15] sm:text-[46px] lg:text-[54px] xl:text-[62px] text-[#2F2A85]">
                 Work should fit a woman’s life.
               </h1>
 
-              <p className="max-w-xl font-inter text-base sm:text-lg leading-relaxed text-[#5A5690]">
-                Millions of women want to work. Distance, safety, care and
-                unclear pay get in the way. Even Gigs is built around them.
+              <p className="max-w-xl font-inter text-[13.5px] sm:text-lg leading-[1.48] sm:leading-relaxed text-[#5A5690]">
+                <span className="sm:hidden">
+                  Millions of women want to work. Even Gigs removes distance,
+                  safety, care and pay barriers.
+                </span>
+                <span className="hidden sm:inline">
+                  Millions of women want to work. Distance, safety, care and
+                  unclear pay get in the way. Even Gigs is built around them.
+                </span>
               </p>
 
-              <div className="mt-1 flex flex-wrap items-center gap-3.5">
+              <div className="mt-1 flex w-full flex-nowrap items-center gap-2.5 sm:w-auto sm:gap-3.5">
                 <Link
                   href="/#download"
-                  className="inline-flex items-center gap-2.5 rounded-full bg-[#2F2A85] px-7 py-3.5 font-inter text-sm sm:text-base font-semibold text-white transition-opacity hover:opacity-95"
+                  className="inline-flex h-10 sm:h-auto flex-1 sm:flex-none items-center justify-center gap-2 whitespace-nowrap rounded-full bg-[#2F2A85] px-4 sm:px-7 sm:py-3.5 font-inter text-[13px] sm:text-base font-semibold text-white transition-opacity hover:opacity-95"
                 >
                   <span>Download the app</span>
                   <svg
-                    width="18"
-                    height="18"
+                    width="16"
+                    height="16"
                     viewBox="0 0 24 24"
                     fill="none"
                     xmlns="http://www.w3.org/2000/svg"
@@ -293,7 +299,7 @@ export default function WhyEvenGigsPage() {
 
                 <a
                   href="#data"
-                  className="inline-flex items-center justify-center rounded-full border-2 border-[#2F2A85] px-7 py-3 font-inter text-sm sm:text-base font-semibold text-[#2F2A85] transition-colors hover:bg-[#2F2A85]/5"
+                  className="inline-flex h-10 sm:h-auto flex-1 sm:flex-none items-center justify-center whitespace-nowrap rounded-full border-2 border-[#2F2A85] px-4 sm:px-7 sm:py-3 font-inter text-[13px] sm:text-base font-semibold text-[#2F2A85] transition-colors hover:bg-[#2F2A85]/5"
                 >
                   See the data
                 </a>
@@ -301,13 +307,13 @@ export default function WhyEvenGigsPage() {
             </div>
 
             {/* Right 35% donut visual */}
-            <div className="relative mx-auto flex w-full max-w-[480px] items-center justify-center py-8">
+            <div className="relative mx-auto flex w-full max-w-[260px] sm:max-w-[400px] lg:max-w-[480px] items-center justify-center py-3 sm:py-8">
               <div
                 aria-hidden="true"
-                className="pointer-events-none absolute h-[340px] w-[340px] sm:h-[390px] sm:w-[390px] lg:h-[420px] lg:w-[420px] xl:h-[460px] xl:w-[460px] rounded-full bg-[#F5B800]/14"
+                className="pointer-events-none absolute h-[236px] w-[236px] sm:h-[390px] sm:w-[390px] lg:h-[420px] lg:w-[420px] xl:h-[460px] xl:w-[460px] rounded-full bg-[#F5B800]/14"
               />
 
-              <div className="relative flex h-[290px] w-[290px] sm:h-[330px] sm:w-[330px] lg:h-[360px] lg:w-[360px] xl:h-[400px] xl:w-[400px] items-center justify-center rounded-full bg-white shadow-[0_18px_42px_-16px_rgba(47,42,133,0.14)]">
+              <div className="relative flex h-[208px] w-[208px] sm:h-[330px] sm:w-[330px] lg:h-[360px] lg:w-[360px] xl:h-[400px] xl:w-[400px] items-center justify-center rounded-full bg-white shadow-[0_18px_42px_-16px_rgba(47,42,133,0.14)]">
                 <svg
                   viewBox="0 0 320 320"
                   className="h-full w-full -rotate-90"
@@ -334,18 +340,18 @@ export default function WhyEvenGigsPage() {
                   />
                 </svg>
 
-                <div className="absolute inset-0 flex flex-col items-center justify-center px-10 text-center">
-                  <p className="font-dMSerifDisplay text-[68px] sm:text-[82px] leading-none text-[#2F2A85]">
+                <div className="absolute inset-0 flex flex-col items-center justify-center px-6 sm:px-10 text-center">
+                  <p className="font-dMSerifDisplay text-[48px] sm:text-[82px] leading-none text-[#2F2A85]">
                     35%
                   </p>
-                  <p className="mt-2 font-inter text-sm sm:text-base leading-snug text-[#5A5690]">
+                  <p className="mt-1 sm:mt-2 font-inter text-[11px] sm:text-base leading-snug text-[#5A5690]">
                     of women in India are in the workforce
                   </p>
                 </div>
               </div>
 
               {/* Source pill */}
-              <div className="absolute bottom-1 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#2F2A85] px-4 py-2 font-inter text-xs sm:text-sm font-semibold text-white shadow-md">
+              <div className="absolute -bottom-1 sm:bottom-1 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-[#2F2A85] px-3.5 py-1.5 sm:px-4 sm:py-2 font-inter text-[11px] sm:text-sm font-semibold text-white shadow-md">
                 Source: PLFS, Oct 2026
               </div>
 
@@ -423,31 +429,31 @@ export default function WhyEvenGigsPage() {
         </section>
 
         {/* The Picture Today */}
-        <section id="data" className="w-full bg-[#FAF5EB] py-16 lg:py-20">
+        <section id="data" className="w-full bg-[#FAF5EB] py-11 sm:py-16 lg:py-20">
           <div className="mx-auto max-w-6xl px-5 sm:px-8">
             <div className="flex flex-col items-center text-center">
-              <BrandMark className="mb-3.5 h-7 w-7" />
-              <h2 className="font-dMSerifDisplay text-[36px] sm:text-[46px] leading-tight text-[#1D1A55]">
+              <BrandMark className="mb-3 sm:mb-3.5 h-7 w-7" />
+              <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[30px] sm:text-[46px] leading-tight text-[#1D1A55]">
                 The picture today
               </h2>
-              <p className="mt-2.5 font-inter text-base sm:text-lg text-[#5A5690]">
+              <p className="mt-2 sm:mt-2.5 font-inter text-sm sm:text-lg text-[#5A5690]">
                 Fewer than 4 in 10 women are in the workforce.
               </p>
             </div>
 
-            <div className="mt-10 grid grid-cols-1 gap-7 lg:grid-cols-3">
+            <div className="mt-7 sm:mt-10 grid grid-cols-1 gap-5 sm:gap-7 lg:grid-cols-3">
               {/* Card 1: Rural vs Urban */}
-              <article className="flex flex-col justify-between gap-5 rounded-3xl border border-[#2F2A85]/25 bg-white p-7 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]">
+              <article className="flex flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl border border-[#2F2A85]/25 bg-white p-5 sm:p-7 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]">
                 <div>
                   <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
                     Where women work: rural vs urban
                   </h3>
 
-                  <div className="mt-6 flex flex-col gap-4">
+                  <div className="mt-5 sm:mt-6 flex flex-col gap-3.5 sm:gap-4">
                     {WORKFORCE_BARS.map((bar) => (
                       <div
                         key={bar.label}
-                        className="grid grid-cols-[64px_1fr_54px] items-center gap-3"
+                        className="grid grid-cols-[58px_1fr_50px] sm:grid-cols-[64px_1fr_54px] items-center gap-2.5 sm:gap-3"
                       >
                         <span className="font-inter text-sm font-medium text-[#1D1A55]">
                           {bar.label}
@@ -478,7 +484,7 @@ export default function WhyEvenGigsPage() {
               </article>
 
               {/* Card 2: Informal work (10x10 waffle chart) */}
-              <article className="flex flex-col justify-between gap-5 rounded-3xl border border-[#2F2A85]/25 bg-white p-7 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]">
+              <article className="flex flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl border border-[#2F2A85]/25 bg-white p-5 sm:p-7 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]">
                 <div>
                   <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
                     Informal work
@@ -486,19 +492,19 @@ export default function WhyEvenGigsPage() {
 
                   <div
                     aria-label="82 out of 100 women are in informal jobs"
-                    className="mt-5 grid w-fit grid-cols-10 gap-1.5"
+                    className="mx-auto sm:mx-0 mt-5 grid w-fit grid-cols-10 gap-1 sm:gap-1.5"
                   >
                     {WAFFLE_CELLS.map((filled, idx) => (
                       <span
                         key={idx}
-                        className={`h-4 w-4 rounded-[4px] ${
+                        className={`h-3.5 w-3.5 sm:h-4 sm:w-4 rounded-[3px] sm:rounded-[4px] ${
                           filled ? "bg-[#2F2A85]" : "bg-[#E9E6F8]"
                         }`}
                       />
                     ))}
                   </div>
 
-                  <p className="mt-5 font-dMSerifDisplay text-[48px] leading-none text-[#2F2A85]">
+                  <p className="mt-5 text-center sm:text-left font-dMSerifDisplay text-[44px] sm:text-[48px] leading-none text-[#2F2A85]">
                     82%
                   </p>
                 </div>
@@ -515,7 +521,7 @@ export default function WhyEvenGigsPage() {
               </article>
 
               {/* Card 3: Young rural women */}
-              <article className="flex flex-col justify-between gap-5 rounded-3xl border border-[#2F2A85]/25 bg-white p-7 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]">
+              <article className="flex flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl border border-[#2F2A85]/25 bg-white p-5 sm:p-7 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]">
                 <div>
                   <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
                     Young rural women (15–29)
@@ -547,7 +553,7 @@ export default function WhyEvenGigsPage() {
         </section>
 
         {/* What Holds Women Back */}
-        <section className="relative w-full overflow-hidden bg-white py-16 lg:py-20">
+        <section className="relative w-full overflow-hidden bg-white py-11 sm:py-16 lg:py-20">
           <div
             aria-hidden="true"
             className="pointer-events-none hidden md:block absolute -left-36 -top-28 h-80 w-80 rounded-full border-[1.5px] border-[#2F2A85]/12"
@@ -559,37 +565,39 @@ export default function WhyEvenGigsPage() {
 
           <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
             <div className="flex flex-col items-center text-center">
-              <BrandMark className="mb-3.5 h-7 w-7" />
-              <h2 className="font-dMSerifDisplay text-[36px] sm:text-[46px] leading-tight text-[#1D1A55]">
+              <BrandMark className="mb-3 sm:mb-3.5 h-7 w-7" />
+              <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[30px] sm:text-[46px] leading-tight text-[#1D1A55]">
                 What holds women back
               </h2>
-              <p className="mt-2.5 font-inter text-base sm:text-lg text-[#5A5690]">
+              <p className="mt-2 sm:mt-2.5 font-inter text-sm sm:text-lg text-[#5A5690]">
                 Five barriers. One answer for each.
               </p>
             </div>
 
-            <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
+            <div className="mt-7 sm:mt-10 grid grid-cols-1 gap-3.5 sm:gap-5 sm:grid-cols-2 lg:grid-cols-5">
               {BARRIERS.map((item) => (
                 <article
                   key={item.title}
-                  className="flex flex-col justify-between gap-4 rounded-3xl border border-[#2F2A85]/25 bg-white p-5 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]"
+                  className="flex flex-col justify-between gap-3 sm:gap-4 rounded-2xl sm:rounded-3xl border border-[#2F2A85]/20 sm:border-[#2F2A85]/25 bg-white p-4 sm:p-5 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]"
                 >
-                  <div>
-                    <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#2F2A85]">
+                  <div className="flex items-start gap-3.5 sm:block">
+                    <div className="flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-xl sm:rounded-2xl bg-[#2F2A85]">
                       {item.icon}
                     </div>
-                    <h3 className="mt-4 font-inter text-lg font-bold text-[#1D1A55]">
-                      {item.title}
-                    </h3>
-                    <p className="mt-1.5 font-inter text-sm leading-relaxed text-[#5A5690]">
-                      {item.problem}
-                    </p>
+                    <div className="min-w-0">
+                      <h3 className="sm:mt-4 font-inter text-base sm:text-lg font-bold text-[#1D1A55]">
+                        {item.title}
+                      </h3>
+                      <p className="mt-0.5 sm:mt-1.5 font-inter text-[13.5px] sm:text-sm leading-relaxed text-[#5A5690]">
+                        {item.problem}
+                      </p>
+                    </div>
                   </div>
 
-                  <div className="flex flex-col items-center gap-3">
+                  <div className="flex flex-col items-center gap-2 sm:gap-3">
                     <svg
-                      width="18"
-                      height="18"
+                      width="16"
+                      height="16"
                       viewBox="0 0 24 24"
                       fill="none"
                       xmlns="http://www.w3.org/2000/svg"
@@ -604,11 +612,11 @@ export default function WhyEvenGigsPage() {
                       />
                     </svg>
 
-                    <div className="w-full rounded-2xl bg-[#F5B800] px-4 py-3 text-left">
-                      <p className="font-inter text-[11px] font-bold tracking-[0.12em] text-[#1D1A55]">
+                    <div className="w-full rounded-xl sm:rounded-2xl bg-[#F5B800] px-3.5 py-2.5 sm:px-4 sm:py-3 text-left">
+                      <p className="font-inter text-[10px] sm:text-[11px] font-bold tracking-[0.12em] text-[#1D1A55]">
                         EVEN GIGS
                       </p>
-                      <p className="mt-0.5 font-inter text-sm font-semibold leading-snug text-[#1D1A55]">
+                      <p className="mt-0.5 font-inter text-[13.5px] sm:text-sm font-semibold leading-snug text-[#1D1A55]">
                         {item.solution}
                       </p>
                     </div>
@@ -620,7 +628,7 @@ export default function WhyEvenGigsPage() {
         </section>
 
         {/* Where the Jobs Are Going */}
-        <section className="relative w-full overflow-hidden bg-[#2F2A85] py-16 lg:py-20">
+        <section className="relative w-full overflow-hidden bg-[#2F2A85] py-11 sm:py-16 lg:py-20">
           <div
             aria-hidden="true"
             className="pointer-events-none hidden md:block absolute -left-32 -top-28 h-80 w-80 rounded-full border-[1.5px] border-white/20"
@@ -632,42 +640,42 @@ export default function WhyEvenGigsPage() {
 
           <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
             <div className="flex flex-col items-center text-center">
-              <BrandMark dotColor="white" className="mb-3.5 h-7 w-7" />
-              <h2 className="font-dMSerifDisplay text-[36px] sm:text-[46px] leading-tight text-white">
+              <BrandMark dotColor="white" className="mb-3 sm:mb-3.5 h-7 w-7" />
+              <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[30px] sm:text-[46px] leading-tight text-white">
                 Where the jobs are going
               </h2>
-              <p className="mt-2.5 font-inter text-base sm:text-lg text-white/85">
+              <p className="mt-2 sm:mt-2.5 font-inter text-sm sm:text-lg text-white/85">
                 Growth is coming in the fields women are asking for.
               </p>
             </div>
 
-            <div className="mt-10 grid grid-cols-1 gap-7 lg:grid-cols-3">
+            <div className="mt-7 sm:mt-10 grid grid-cols-1 gap-5 sm:gap-7 lg:grid-cols-3">
               {/* Card 1: Gig & platform work */}
-              <article className="flex flex-col justify-between gap-5 rounded-3xl bg-white p-7">
+              <article className="flex flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl bg-white p-5 sm:p-7">
                 <div>
                   <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
                     Gig and platform work
                   </h3>
 
-                  <div className="mt-6 flex items-end justify-center gap-10 border-b-[3px] border-[#E9E6F8] pb-0 pt-2">
+                  <div className="mt-5 sm:mt-6 flex items-end justify-center gap-8 sm:gap-10 border-b-[3px] border-[#E9E6F8] pb-0 pt-2">
                     <div className="flex flex-col items-center gap-2">
-                      <span className="font-dMSerifDisplay text-[28px] leading-none text-[#2F2A85]">
+                      <span className="font-dMSerifDisplay text-[24px] sm:text-[28px] leading-none text-[#2F2A85]">
                         7.7M
                       </span>
-                      <div className="h-14 w-20 rounded-t-xl bg-[#2F2A85]" />
+                      <div className="h-12 sm:h-14 w-16 sm:w-20 rounded-t-xl bg-[#2F2A85]" />
                     </div>
 
                     <div className="flex flex-col items-center gap-2">
-                      <span className="font-dMSerifDisplay text-[28px] leading-none text-[#2F2A85]">
+                      <span className="font-dMSerifDisplay text-[24px] sm:text-[28px] leading-none text-[#2F2A85]">
                         23.5M
                       </span>
-                      <div className="h-36 w-20 rounded-t-xl bg-[#F5B800]" />
+                      <div className="h-28 sm:h-36 w-16 sm:w-20 rounded-t-xl bg-[#F5B800]" />
                     </div>
                   </div>
 
-                  <div className="mt-2.5 flex justify-center gap-10 font-inter text-xs font-medium text-[#5A5690]">
-                    <span className="w-20 text-center">2020–21</span>
-                    <span className="w-20 text-center">2029–30</span>
+                  <div className="mt-2.5 flex justify-center gap-8 sm:gap-10 font-inter text-xs font-medium text-[#5A5690]">
+                    <span className="w-16 sm:w-20 text-center">2020–21</span>
+                    <span className="w-16 sm:w-20 text-center">2029–30</span>
                   </div>
 
                   <div className="mt-4 flex justify-center">
@@ -683,14 +691,14 @@ export default function WhyEvenGigsPage() {
               </article>
 
               {/* Card 2: EV sector */}
-              <article className="flex flex-col justify-between gap-5 rounded-3xl bg-white p-7">
+              <article className="flex flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl bg-white p-5 sm:p-7">
                 <div>
                   <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
                     EV sector
                   </h3>
 
-                  <div className="mt-5 flex items-center gap-3.5">
-                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#F5B800]">
+                  <div className="mt-4 sm:mt-5 flex items-center gap-3.5">
+                    <span className="flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-full bg-[#F5B800]">
                       <svg
                         width="22"
                         height="22"
@@ -708,7 +716,7 @@ export default function WhyEvenGigsPage() {
                         />
                       </svg>
                     </span>
-                    <p className="font-dMSerifDisplay text-[44px] sm:text-[50px] leading-none text-[#2F2A85]">
+                    <p className="font-dMSerifDisplay text-[38px] sm:text-[50px] leading-none text-[#2F2A85]">
                       30–40M
                     </p>
                   </div>
@@ -738,7 +746,7 @@ export default function WhyEvenGigsPage() {
               </article>
 
               {/* Card 3: Women in EV and solar */}
-              <article className="flex flex-col justify-between gap-5 rounded-3xl bg-white p-7">
+              <article className="flex flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl bg-white p-5 sm:p-7">
                 <div>
                   <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
                     Women in EV and solar
@@ -770,7 +778,7 @@ export default function WhyEvenGigsPage() {
         </section>
 
         {/* Bottom CTA Banner */}
-        <section className="relative w-full overflow-hidden border-t border-white/15 bg-[#2F2A85] py-16 lg:py-20">
+        <section className="relative w-full overflow-hidden border-t border-white/15 bg-[#2F2A85] py-11 sm:py-16 lg:py-20">
           <div
             aria-hidden="true"
             className="pointer-events-none hidden sm:block absolute -left-24 top-1/2 h-60 w-60 -translate-y-1/2 rounded-full bg-[#F5B800]"
@@ -783,18 +791,18 @@ export default function WhyEvenGigsPage() {
             <div className="h-8 w-72 rounded-full bg-white/15" />
           </div>
 
-          <div className="relative mx-auto flex max-w-5xl flex-col items-center px-6 text-center">
-            <h2 className="font-dMSerifDisplay text-[32px] sm:text-[42px] lg:text-[48px] leading-tight text-white">
+          <div className="relative mx-auto flex max-w-5xl flex-col items-center px-5 sm:px-6 text-center">
+            <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[28px] sm:text-[42px] lg:text-[48px] leading-tight text-white">
               Work on equal terms starts here.
             </h2>
 
-            <p className="mt-3 font-inter text-base sm:text-lg text-white/85">
+            <p className="mt-2.5 sm:mt-3 font-inter text-sm sm:text-lg text-white/85">
               Download Even Gigs and find work on equal terms.
             </p>
 
             <Link
               href="/#download"
-              className="mt-7 inline-flex items-center justify-center rounded-full bg-[#F5B800] px-8 py-3 font-inter text-sm sm:text-base font-semibold text-[#1D1A55] transition-opacity hover:opacity-95"
+              className="mt-6 sm:mt-7 inline-flex h-11 sm:h-auto w-full max-w-[320px] sm:w-auto sm:max-w-none items-center justify-center rounded-full bg-[#F5B800] px-8 sm:py-3 font-inter text-sm sm:text-base font-semibold text-[#1D1A55] transition-opacity hover:opacity-95"
             >
               Download the app
             </Link>

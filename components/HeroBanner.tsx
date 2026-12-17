@@ -211,7 +211,7 @@ export default function HeroBanner() {
 
       {/* 1. Content: Title, Subtitle, Buttons, Mobile Badges */}
       <div className="relative z-20 shrink-0 mx-auto flex w-full max-w-5xl xl:max-w-6xl flex-col items-center justify-start px-4 pt-4 [@media(min-height:740px)]:pt-6 pb-1 sm:px-6 sm:pt-7 lg:px-5 lg:pt-8 lg:pb-0 xl:pt-10 text-center">
-        <h1 className="text-[#2F2A85] font-dMSerifDisplay font-bold text-[clamp(22px,7.8vw,34px)] leading-[1.18] sm:text-[40px] lg:text-[44px] xl:text-[52px] lg:leading-[1.15]">
+        <h1 className="text-[#2F2A85] font-dMSerifDisplay font-normal text-[clamp(22px,7.8vw,34px)] leading-[1.18] sm:text-[40px] lg:text-[44px] xl:text-[52px] lg:leading-[1.15]">
           <span className="block whitespace-nowrap">काम, बराबरी का।</span>
           <span className="block whitespace-nowrap">Work, on equal terms.</span>
         </h1>
