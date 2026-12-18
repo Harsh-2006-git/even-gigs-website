@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BrandLogo } from "./BrandMark";
+import ScrollReveal from "./ScrollReveal";
 
 const FOOTER_COLUMNS = [
   {
@@ -35,7 +36,7 @@ export default function Footer() {
       id="contact"
       className="w-full border-t border-[#2F2A85]/10 bg-white pt-9 pb-5"
     >
-      <div className="w-full px-5 sm:px-8 lg:px-12">
+      <ScrollReveal distance="sm" className="w-full px-5 sm:px-8 lg:px-12">
         <div className="grid w-full grid-cols-1 gap-x-6 gap-y-6 md:grid-cols-3 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:gap-10">
           <div className="md:col-span-3 lg:col-span-1">
             <BrandLogo />
@@ -129,7 +130,7 @@ export default function Footer() {
             © 2026 Even Cargo. All Rights Reserved.
           </p>
         </div>
-      </div>
+      </ScrollReveal>
     </footer>
   );
 }

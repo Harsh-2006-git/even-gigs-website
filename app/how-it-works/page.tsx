@@ -5,6 +5,7 @@ import { BrandMark } from "@/components/BrandMark";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import PhoneMockup from "@/components/PhoneMockup";
+import ScrollReveal from "@/components/ScrollReveal";
 
 export const metadata: Metadata = {
   title: "How it works | EvenGigs",
@@ -710,7 +711,7 @@ export default function HowItWorksPage() {
           />
 
           <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
-            <div className="flex flex-col items-center text-center">
+            <ScrollReveal className="flex flex-col items-center text-center">
               <BrandMark className="mb-3 sm:mb-3.5 h-7 w-7" />
               <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[30px] sm:text-[46px] leading-tight text-[#1D1A55]">
                 Four steps to your next job
@@ -718,7 +719,7 @@ export default function HowItWorksPage() {
               <p className="mt-2 sm:mt-2.5 font-inter text-sm sm:text-lg font-medium text-[#5A5690]">
                 For job seekers
               </p>
-            </div>
+            </ScrollReveal>
 
             <div className="relative mt-7 sm:mt-12 grid grid-cols-1 gap-3.5 sm:gap-8 sm:grid-cols-2 lg:grid-cols-4">
               <div
@@ -726,31 +727,30 @@ export default function HowItWorksPage() {
                 className="pointer-events-none hidden lg:block absolute left-[12.5%] right-[12.5%] top-7 h-[3px] bg-[#F5B800]"
               />
 
-              {JOB_SEEKER_STEPS.map((item) => (
-                <div
-                  key={item.step}
-                  className="relative flex flex-row sm:flex-col items-start sm:items-center gap-3.5 sm:gap-4 rounded-2xl border border-[#2F2A85]/12 bg-white p-4 sm:border-0 sm:bg-transparent sm:px-2 sm:py-0 sm:text-center shadow-xs sm:shadow-none"
-                >
-                  <div className="relative flex shrink-0 flex-col items-center gap-2 sm:contents">
-                    <div className="relative z-10 flex h-9 w-9 sm:h-14 sm:w-14 items-center justify-center rounded-full border-2 sm:border-4 border-white bg-[#F5B800] font-dMSerifDisplay text-[18px] sm:text-[26px] leading-none text-[#2F2A85] shadow-xs">
-                      {item.step}
+              {JOB_SEEKER_STEPS.map((item, idx) => (
+                <ScrollReveal key={item.step} delayMs={idx * 120} className="h-full">
+                  <div className="relative flex h-full flex-row sm:flex-col items-start sm:items-center gap-3.5 sm:gap-4 rounded-2xl border border-[#2F2A85]/12 bg-white p-4 sm:border-0 sm:bg-transparent sm:px-2 sm:py-0 sm:text-center shadow-xs sm:shadow-none">
+                    <div className="relative flex shrink-0 flex-col items-center gap-2 sm:contents">
+                      <div className="relative z-10 flex h-9 w-9 sm:h-14 sm:w-14 items-center justify-center rounded-full border-2 sm:border-4 border-white bg-[#F5B800] font-dMSerifDisplay text-[18px] sm:text-[26px] leading-none text-[#2F2A85] shadow-xs">
+                        {item.step}
+                      </div>
+
+                      <div className="flex h-11 w-11 sm:h-16 sm:w-16 items-center justify-center rounded-xl sm:rounded-2xl bg-[#2F2A85]">
+                        {item.icon}
+                      </div>
                     </div>
 
-                    <div className="flex h-11 w-11 sm:h-16 sm:w-16 items-center justify-center rounded-xl sm:rounded-2xl bg-[#2F2A85]">
-                      {item.icon}
+                    <div className="min-w-0 text-left sm:text-center">
+                      <h3 className="font-inter text-base sm:text-lg font-bold leading-snug text-[#1D1A55]">
+                        {item.title}
+                      </h3>
+
+                      <p className="mt-1 sm:mt-2 font-inter text-[13.5px] sm:text-[15px] leading-relaxed text-[#5A5690]">
+                        {item.description}
+                      </p>
                     </div>
                   </div>
-
-                  <div className="min-w-0 text-left sm:text-center">
-                    <h3 className="font-inter text-base sm:text-lg font-bold leading-snug text-[#1D1A55]">
-                      {item.title}
-                    </h3>
-
-                    <p className="mt-1 sm:mt-2 font-inter text-[13.5px] sm:text-[15px] leading-relaxed text-[#5A5690]">
-                      {item.description}
-                    </p>
-                  </div>
-                </div>
+                </ScrollReveal>
               ))}
             </div>
           </div>
@@ -764,7 +764,7 @@ export default function HowItWorksPage() {
           />
 
           <div className="relative mx-auto max-w-5xl px-5 sm:px-8">
-            <div className="flex flex-col items-center text-center">
+            <ScrollReveal className="flex flex-col items-center text-center">
               <BrandMark className="mb-3 sm:mb-3.5 h-7 w-7" />
               <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[30px] sm:text-[46px] leading-tight text-[#1D1A55]">
                 Read a listing at a glance
@@ -772,11 +772,11 @@ export default function HowItWorksPage() {
               <p className="mt-2 sm:mt-2.5 font-inter text-sm sm:text-lg text-[#5A5690]">
                 Everything you need, before you apply.
               </p>
-            </div>
+            </ScrollReveal>
 
             <div className="mt-8 sm:mt-12 grid grid-cols-1 items-center gap-8 sm:gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
               {/* Annotated listing card */}
-              <div className="flex flex-col gap-4 sm:gap-5 rounded-[24px] sm:rounded-[28px] border-[1.5px] border-[#2F2A85] bg-white p-5 sm:p-9 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.12)]">
+              <ScrollReveal delayMs={60} className="flex flex-col gap-4 sm:gap-5 rounded-[24px] sm:rounded-[28px] border-[1.5px] border-[#2F2A85] bg-white p-5 sm:p-9 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.12)]">
                 <div className="flex items-center justify-between gap-4">
                   <p className="font-inter text-xl sm:text-[28px] font-bold text-[#1D1A55]">
                     Retail associate
@@ -869,10 +869,10 @@ export default function HowItWorksPage() {
                     5
                   </span>
                 </div>
-              </div>
+              </ScrollReveal>
 
               {/* 5-item legend */}
-              <div className="flex flex-col gap-5">
+              <ScrollReveal delayMs={180} className="flex flex-col gap-5">
                 {LISTING_LEGEND.map((item) => (
                   <div key={item.num} className="flex items-center gap-4">
                     <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#F5B800] font-inter text-base font-bold text-[#1D1A55]">
@@ -888,7 +888,7 @@ export default function HowItWorksPage() {
                     </div>
                   </div>
                 ))}
-              </div>
+              </ScrollReveal>
             </div>
           </div>
         </section>
@@ -905,7 +905,7 @@ export default function HowItWorksPage() {
           />
 
           <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
-            <div className="flex flex-col items-center text-center">
+            <ScrollReveal className="flex flex-col items-center text-center">
               <BrandMark dotColor="white" className="mb-3 sm:mb-3.5 h-7 w-7" />
               <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[30px] sm:text-[46px] leading-tight text-white">
                 Every employer is checked first
@@ -913,36 +913,38 @@ export default function HowItWorksPage() {
               <p className="mt-2 sm:mt-2.5 font-inter text-sm sm:text-lg text-white/85">
                 If it is on Even Gigs, someone has already looked into it.
               </p>
-            </div>
+            </ScrollReveal>
 
             <div className="mt-7 sm:mt-10 grid grid-cols-1 items-center gap-3 sm:gap-6 lg:grid-cols-[1fr_auto_1fr_auto_1fr]">
               {VERIFICATION_STEPS.map((item, idx) => (
                 <div key={item.title} className="contents">
-                  <article
-                    className={`flex h-full flex-row sm:flex-col items-center gap-3.5 rounded-2xl sm:rounded-3xl p-4 sm:px-6 sm:py-8 text-left sm:text-center ${
-                      item.gold ? "bg-[#F5B800]" : "bg-white"
-                    }`}
-                  >
-                    <div
-                      className={`flex h-12 w-12 sm:h-14 sm:w-14 shrink-0 items-center justify-center rounded-xl sm:rounded-2xl ${
-                        item.gold ? "bg-[#1D1A55]" : "bg-[#2F2A85]"
+                  <ScrollReveal delayMs={idx * 130} className="h-full">
+                    <article
+                      className={`flex h-full flex-row sm:flex-col items-center gap-3.5 rounded-2xl sm:rounded-3xl p-4 sm:px-6 sm:py-8 text-left sm:text-center ${
+                        item.gold ? "bg-[#F5B800]" : "bg-white"
                       }`}
                     >
-                      {item.icon}
-                    </div>
-                    <div className="min-w-0">
-                      <h3 className="font-inter text-base sm:text-xl font-bold text-[#1D1A55]">
-                        {item.title}
-                      </h3>
-                      <p
-                        className={`mt-0.5 sm:mt-1.5 font-inter text-[13.5px] sm:text-base leading-relaxed ${
-                          item.gold ? "text-[#1D1A55]/90" : "text-[#5A5690]"
+                      <div
+                        className={`flex h-12 w-12 sm:h-14 sm:w-14 shrink-0 items-center justify-center rounded-xl sm:rounded-2xl ${
+                          item.gold ? "bg-[#1D1A55]" : "bg-[#2F2A85]"
                         }`}
                       >
-                        {item.description}
-                      </p>
-                    </div>
-                  </article>
+                        {item.icon}
+                      </div>
+                      <div className="min-w-0">
+                        <h3 className="font-inter text-base sm:text-xl font-bold text-[#1D1A55]">
+                          {item.title}
+                        </h3>
+                        <p
+                          className={`mt-0.5 sm:mt-1.5 font-inter text-[13.5px] sm:text-base leading-relaxed ${
+                            item.gold ? "text-[#1D1A55]/90" : "text-[#5A5690]"
+                          }`}
+                        >
+                          {item.description}
+                        </p>
+                      </div>
+                    </article>
+                  </ScrollReveal>
                   {idx < VERIFICATION_STEPS.length - 1 && (
                     <RightArrowIcon color="#F5B800" />
                   )}
@@ -954,7 +956,7 @@ export default function HowItWorksPage() {
 
         {/* Jobs You Can Find */}
         <section className="w-full bg-white py-11 sm:py-16 lg:py-20">
-          <div className="mx-auto flex max-w-5xl flex-col items-center px-5 sm:px-8 text-center">
+          <ScrollReveal className="mx-auto flex max-w-5xl flex-col items-center px-5 sm:px-8 text-center">
             <BrandMark className="mb-3 sm:mb-3.5 h-7 w-7" />
             <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[30px] sm:text-[46px] leading-tight text-[#1D1A55]">
               Jobs you can find
@@ -982,7 +984,7 @@ export default function HowItWorksPage() {
                 );
               })}
             </div>
-          </div>
+          </ScrollReveal>
         </section>
 
         {/* Learn While You Earn */}
@@ -993,7 +995,7 @@ export default function HowItWorksPage() {
           />
 
           <div className="relative mx-auto max-w-5xl px-5 sm:px-8 text-center">
-            <div className="flex flex-col items-center">
+            <ScrollReveal className="flex flex-col items-center">
               <BrandMark className="mb-3 sm:mb-3.5 h-7 w-7" />
               <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[30px] sm:text-[46px] leading-tight text-[#1D1A55]">
                 Learn while you earn
@@ -1001,29 +1003,36 @@ export default function HowItWorksPage() {
               <p className="mt-2 sm:mt-2.5 font-inter text-sm sm:text-lg text-[#5A5690]">
                 Paid apprenticeships take you from day one to a certificate.
               </p>
-            </div>
+            </ScrollReveal>
 
             <div className="mt-7 sm:mt-10 grid grid-cols-2 items-stretch lg:items-end gap-3 sm:gap-4 lg:grid-cols-4">
-              {APPRENTICESHIP_STEPS.map((step) => (
-                <div
+              {APPRENTICESHIP_STEPS.map((step, idx) => (
+                <ScrollReveal
                   key={step.label}
-                  className={`flex min-h-[116px] sm:min-h-0 flex-col items-start justify-start gap-2.5 rounded-2xl sm:rounded-3xl p-4 sm:p-5 text-left ${step.heightClass} ${
-                    step.gold
-                      ? "bg-[#F5B800] text-[#1D1A55]"
-                      : "bg-[#2F2A85] text-white"
-                  }`}
+                  delayMs={idx * 120}
+                  className={`h-full w-full ${step.heightClass}`}
                 >
-                  {step.icon}
-                  <p className="font-inter text-base sm:text-xl font-bold leading-snug">
-                    {step.label}
-                  </p>
-                </div>
+                  <div
+                    className={`flex h-full min-h-[116px] sm:min-h-0 flex-col items-start justify-start gap-2.5 rounded-2xl sm:rounded-3xl p-4 sm:p-5 text-left ${
+                      step.gold
+                        ? "bg-[#F5B800] text-[#1D1A55]"
+                        : "bg-[#2F2A85] text-white"
+                    }`}
+                  >
+                    {step.icon}
+                    <p className="font-inter text-base sm:text-xl font-bold leading-snug">
+                      {step.label}
+                    </p>
+                  </div>
+                </ScrollReveal>
               ))}
             </div>
 
-            <p className="mt-6 sm:mt-8 font-inter text-sm sm:text-lg font-medium text-[#1D1A55]">
-              Your experience counts when you apply for the next job.
-            </p>
+            <ScrollReveal delayMs={160}>
+              <p className="mt-6 sm:mt-8 font-inter text-sm sm:text-lg font-medium text-[#1D1A55]">
+                Your experience counts when you apply for the next job.
+              </p>
+            </ScrollReveal>
           </div>
         </section>
 
@@ -1039,32 +1048,34 @@ export default function HowItWorksPage() {
           />
 
           <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
-            <div className="flex flex-col items-center text-center">
+            <ScrollReveal className="flex flex-col items-center text-center">
               <BrandMark dotColor="white" className="mb-3 sm:mb-3.5 h-7 w-7" />
               <h2 className="max-w-4xl font-dMSerifDisplay font-bold sm:font-normal text-[28px] sm:text-[44px] leading-tight text-[#1D1A55]">
                 Hiring? Three steps to reach women ready to start.
               </h2>
-            </div>
+            </ScrollReveal>
 
             <div className="mt-7 sm:mt-10 grid grid-cols-1 items-center gap-3 sm:gap-6 lg:grid-cols-[1fr_auto_1fr_auto_1fr]">
               {EMPLOYER_STEPS.map((item, idx) => (
                 <div key={item.num} className="contents">
-                  <article className="flex h-full flex-col items-start gap-3 sm:gap-4 rounded-2xl sm:rounded-3xl bg-white p-4 sm:p-7 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.12)]">
-                    <div className="flex items-center gap-3">
-                      <span className="flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-[#2F2A85] font-dMSerifDisplay text-xl sm:text-2xl text-[#F5B800]">
-                        {item.num}
-                      </span>
-                      <span className="flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-2xl bg-[#F5B800]">
-                        {item.icon}
-                      </span>
-                    </div>
-                    <h3 className="font-inter text-lg sm:text-xl font-bold text-[#1D1A55]">
-                      {item.title}
-                    </h3>
-                    <p className="font-inter text-sm sm:text-base leading-relaxed text-[#5A5690]">
-                      {item.description}
-                    </p>
-                  </article>
+                  <ScrollReveal delayMs={idx * 130} className="h-full">
+                    <article className="flex h-full flex-col items-start gap-3 sm:gap-4 rounded-2xl sm:rounded-3xl bg-white p-4 sm:p-7 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.12)]">
+                      <div className="flex items-center gap-3">
+                        <span className="flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-full bg-[#2F2A85] font-dMSerifDisplay text-xl sm:text-2xl text-[#F5B800]">
+                          {item.num}
+                        </span>
+                        <span className="flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-2xl bg-[#F5B800]">
+                          {item.icon}
+                        </span>
+                      </div>
+                      <h3 className="font-inter text-lg sm:text-xl font-bold text-[#1D1A55]">
+                        {item.title}
+                      </h3>
+                      <p className="font-inter text-sm sm:text-base leading-relaxed text-[#5A5690]">
+                        {item.description}
+                      </p>
+                    </article>
+                  </ScrollReveal>
                   {idx < EMPLOYER_STEPS.length - 1 && (
                     <RightArrowIcon color="#1D1A55" />
                   )}
@@ -1072,14 +1083,14 @@ export default function HowItWorksPage() {
               ))}
             </div>
 
-            <div className="mt-8 sm:mt-10 flex justify-center">
+            <ScrollReveal delayMs={180} className="mt-8 sm:mt-10 flex justify-center">
               <Link
                 href="/#for-employers"
                 className="inline-flex h-11 sm:h-auto w-full max-w-[320px] sm:w-auto sm:max-w-none items-center justify-center rounded-full bg-[#2F2A85] px-8 sm:py-3 font-inter text-sm sm:text-base font-semibold text-white transition-opacity hover:opacity-95"
               >
                 Post a job
               </Link>
-            </div>
+            </ScrollReveal>
           </div>
         </section>
 
@@ -1097,7 +1108,10 @@ export default function HowItWorksPage() {
             <div className="h-8 w-72 rounded-full bg-white/15" />
           </div>
 
-          <div className="relative mx-auto flex max-w-5xl flex-col items-center px-5 sm:px-6 text-center">
+          <ScrollReveal
+            delayMs={80}
+            className="relative mx-auto flex max-w-5xl flex-col items-center px-5 sm:px-6 text-center"
+          >
             <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[28px] sm:text-[42px] lg:text-[48px] leading-tight text-white">
               Your next job could be a few streets away.
             </h2>
@@ -1112,7 +1126,7 @@ export default function HowItWorksPage() {
             >
               Download the app
             </Link>
-          </div>
+          </ScrollReveal>
         </section>
       </main>
 

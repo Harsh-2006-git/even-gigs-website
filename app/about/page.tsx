@@ -6,6 +6,7 @@ import { BrandMark } from "@/components/BrandMark";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import PhoneMockup from "@/components/PhoneMockup";
+import ScrollReveal from "@/components/ScrollReveal";
 
 export const metadata: Metadata = {
   title: "About Even Cargo | EvenGigs",
@@ -548,7 +549,7 @@ export default function AboutEvenCargoPage() {
         {/* Our Story */}
         <section id="our-story" className="w-full bg-white py-11 sm:py-16 lg:py-20">
           <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-8 sm:gap-10 px-5 sm:px-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
-            <div className="flex flex-col items-start gap-4 sm:gap-5">
+            <ScrollReveal className="flex flex-col items-start gap-4 sm:gap-5">
               <BrandMark className="h-7 w-7" />
 
               <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[30px] sm:text-[46px] leading-tight text-[#1D1A55]">
@@ -570,9 +571,9 @@ export default function AboutEvenCargoPage() {
                 access to opportunity, and to prove that women can lead in the
                 fastest-growing part of the economy.
               </p>
-            </div>
+            </ScrollReveal>
 
-            <div className="relative overflow-hidden rounded-[26px] sm:rounded-[32px] bg-[#F5B800] p-6 sm:p-11">
+            <ScrollReveal delayMs={160} className="relative overflow-hidden rounded-[26px] sm:rounded-[32px] bg-[#F5B800] p-6 sm:p-11">
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute -right-6 top-7 flex flex-col items-end gap-2.5"
@@ -646,7 +647,7 @@ export default function AboutEvenCargoPage() {
                   </span>
                 </div>
               </div>
-            </div>
+            </ScrollReveal>
           </div>
         </section>
 
@@ -662,7 +663,7 @@ export default function AboutEvenCargoPage() {
           />
 
           <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
-            <div className="flex flex-col items-center text-center">
+            <ScrollReveal className="flex flex-col items-center text-center">
               <BrandMark className="mb-3 sm:mb-3.5 h-7 w-7" />
               <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[30px] sm:text-[46px] leading-tight text-[#1D1A55]">
                 How we work
@@ -670,27 +671,26 @@ export default function AboutEvenCargoPage() {
               <p className="mt-2 sm:mt-2.5 font-inter text-sm sm:text-lg text-[#5A5690]">
                 Four promises behind every Even Cargo delivery partner.
               </p>
-            </div>
+            </ScrollReveal>
 
             <div className="mt-7 sm:mt-10 grid grid-cols-1 gap-4 sm:gap-6 sm:grid-cols-2 lg:grid-cols-4">
-              {PROMISES.map((item) => (
-                <article
-                  key={item.title}
-                  className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-[#2F2A85]/20 bg-white p-5 sm:p-6 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.12)]"
-                >
-                  <div>
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#2F2A85]">
-                      {item.icon}
+              {PROMISES.map((item, idx) => (
+                <ScrollReveal key={item.title} delayMs={idx * 120} className="h-full">
+                  <article className="flex h-full flex-col items-start justify-between gap-4 rounded-2xl border border-[#2F2A85]/20 bg-white p-5 sm:p-6 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.12)]">
+                    <div>
+                      <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#2F2A85]">
+                        {item.icon}
+                      </div>
+                      <h3 className="mt-4 font-inter text-lg font-bold text-[#1D1A55]">
+                        {item.title}
+                      </h3>
+                      <p className="mt-2 font-inter text-sm leading-relaxed text-[#5A5690]">
+                        {item.description}
+                      </p>
                     </div>
-                    <h3 className="mt-4 font-inter text-lg font-bold text-[#1D1A55]">
-                      {item.title}
-                    </h3>
-                    <p className="mt-2 font-inter text-sm leading-relaxed text-[#5A5690]">
-                      {item.description}
-                    </p>
-                  </div>
-                  <div className="h-1.5 w-12 rounded-full bg-[#F5B800]" />
-                </article>
+                    <div className="h-1.5 w-12 rounded-full bg-[#F5B800]" />
+                  </article>
+                </ScrollReveal>
               ))}
             </div>
           </div>
@@ -698,7 +698,7 @@ export default function AboutEvenCargoPage() {
 
         {/* Delivering for Platforms You Know */}
         <section className="w-full bg-white py-11 sm:py-16 lg:py-20">
-          <div className="mx-auto flex max-w-5xl flex-col items-center px-5 sm:px-8 text-center">
+          <ScrollReveal className="mx-auto flex max-w-5xl flex-col items-center px-5 sm:px-8 text-center">
             <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[28px] sm:text-[44px] leading-tight text-[#1D1A55]">
               Delivering for platforms you know
             </h2>
@@ -718,7 +718,7 @@ export default function AboutEvenCargoPage() {
                 </span>
               ))}
             </div>
-          </div>
+          </ScrollReveal>
         </section>
 
         {/* Our Impact */}
@@ -733,29 +733,28 @@ export default function AboutEvenCargoPage() {
           />
 
           <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
-            <div className="flex flex-col items-center text-center">
+            <ScrollReveal className="flex flex-col items-center text-center">
               <BrandMark dotColor="white" className="mb-3 sm:mb-3.5 h-7 w-7" />
               <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[30px] sm:text-[46px] leading-tight text-[#1D1A55]">
                 Our Impact
               </h2>
-            </div>
+            </ScrollReveal>
 
             <div className="mt-7 sm:mt-10 grid grid-cols-1 gap-4 sm:gap-6 md:grid-cols-3">
-              {IMPACT_STATS.map((stat) => (
-                <div
-                  key={stat.label}
-                  className="flex flex-col items-center justify-between gap-2.5 sm:gap-3 rounded-2xl border border-[#2F2A85]/20 bg-white px-5 py-6 sm:px-6 sm:py-8 text-center shadow-[0_12px_28px_-10px_rgba(46,41,133,0.12)]"
-                >
-                  <div>
-                    <p className="font-dMSerifDisplay text-[38px] sm:text-[52px] leading-tight text-[#2F2A85]">
-                      {stat.value}
-                    </p>
-                    <p className="mt-2 font-inter text-sm sm:text-base text-[#5A5690]">
-                      {stat.label}
-                    </p>
+              {IMPACT_STATS.map((stat, idx) => (
+                <ScrollReveal key={stat.label} delayMs={idx * 130} className="h-full">
+                  <div className="flex h-full flex-col items-center justify-between gap-2.5 sm:gap-3 rounded-2xl border border-[#2F2A85]/20 bg-white px-5 py-6 sm:px-6 sm:py-8 text-center shadow-[0_12px_28px_-10px_rgba(46,41,133,0.12)]">
+                    <div>
+                      <p className="font-dMSerifDisplay text-[38px] sm:text-[52px] leading-tight text-[#2F2A85]">
+                        {stat.value}
+                      </p>
+                      <p className="mt-2 font-inter text-sm sm:text-base text-[#5A5690]">
+                        {stat.label}
+                      </p>
+                    </div>
+                    <div className="mt-2 h-1.5 w-12 rounded-full bg-[#F5B800]" />
                   </div>
-                  <div className="mt-2 h-1.5 w-12 rounded-full bg-[#F5B800]" />
-                </div>
+                </ScrollReveal>
               ))}
             </div>
           </div>
@@ -763,7 +762,7 @@ export default function AboutEvenCargoPage() {
 
         {/* Testimonial Quote */}
         <section className="w-full bg-white py-11 sm:py-16 lg:py-20">
-          <div className="mx-auto flex max-w-7xl flex-col items-center px-5 sm:px-8 text-center">
+          <ScrollReveal className="mx-auto flex max-w-7xl flex-col items-center px-5 sm:px-8 text-center">
             <svg
               width="38"
               height="38"
@@ -789,7 +788,7 @@ export default function AboutEvenCargoPage() {
             <p className="mt-3 font-inter text-base sm:text-lg text-[#5A5690]">
               Sita, Delhi
             </p>
-          </div>
+          </ScrollReveal>
         </section>
 
         {/* Introducing Even Gigs */}
@@ -805,7 +804,7 @@ export default function AboutEvenCargoPage() {
 
           <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 sm:gap-12 px-5 sm:px-8 lg:grid-cols-[1.15fr_0.85fr]">
             {/* Left content */}
-            <div className="flex flex-col items-center text-center lg:items-start lg:text-left gap-4 sm:gap-5">
+            <ScrollReveal className="flex flex-col items-center text-center lg:items-start lg:text-left gap-4 sm:gap-5">
               <span className="inline-flex items-center rounded-full bg-[#F5B800] px-4 py-1.5 font-inter text-xs sm:text-[13px] font-semibold tracking-[0.12em] text-[#1D1A55]">
                 NEW FROM EVEN CARGO
               </span>
@@ -879,10 +878,10 @@ export default function AboutEvenCargoPage() {
                   I’m hiring
                 </Link>
               </div>
-            </div>
+            </ScrollReveal>
 
             {/* Right phone mockup stage */}
-            <div className="relative mx-auto flex w-full max-w-[340px] sm:max-w-[420px] items-center justify-center py-4 sm:py-6">
+            <ScrollReveal delayMs={180} className="relative mx-auto flex w-full max-w-[340px] sm:max-w-[420px] items-center justify-center py-4 sm:py-6">
               <div
                 aria-hidden="true"
                 className="pointer-events-none absolute h-[290px] w-[290px] sm:h-[380px] sm:w-[380px] rounded-full bg-[#F5B800]"
@@ -981,7 +980,7 @@ export default function AboutEvenCargoPage() {
                   />
                 </svg>
               </FloatingIconCard>
-            </div>
+            </ScrollReveal>
           </div>
         </section>
       </main>

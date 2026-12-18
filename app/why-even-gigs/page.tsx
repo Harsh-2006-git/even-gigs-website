@@ -4,6 +4,7 @@ import type { ReactNode } from "react";
 import { BrandMark } from "@/components/BrandMark";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
+import ScrollReveal from "@/components/ScrollReveal";
 
 export const metadata: Metadata = {
   title: "Why Even Gigs | EvenGigs",
@@ -431,7 +432,7 @@ export default function WhyEvenGigsPage() {
         {/* The Picture Today */}
         <section id="data" className="w-full bg-[#FAF5EB] py-11 sm:py-16 lg:py-20">
           <div className="mx-auto max-w-6xl px-5 sm:px-8">
-            <div className="flex flex-col items-center text-center">
+            <ScrollReveal className="flex flex-col items-center text-center">
               <BrandMark className="mb-3 sm:mb-3.5 h-7 w-7" />
               <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[30px] sm:text-[46px] leading-tight text-[#1D1A55]">
                 The picture today
@@ -439,115 +440,121 @@ export default function WhyEvenGigsPage() {
               <p className="mt-2 sm:mt-2.5 font-inter text-sm sm:text-lg text-[#5A5690]">
                 Fewer than 4 in 10 women are in the workforce.
               </p>
-            </div>
+            </ScrollReveal>
 
             <div className="mt-7 sm:mt-10 grid grid-cols-1 gap-5 sm:gap-7 lg:grid-cols-3">
               {/* Card 1: Rural vs Urban */}
-              <article className="flex flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl border border-[#2F2A85]/25 bg-white p-5 sm:p-7 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]">
-                <div>
-                  <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
-                    Where women work: rural vs urban
-                  </h3>
+              <ScrollReveal delayMs={0} className="h-full">
+                <article className="flex h-full flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl border border-[#2F2A85]/25 bg-white p-5 sm:p-7 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]">
+                  <div>
+                    <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
+                      Where women work: rural vs urban
+                    </h3>
 
-                  <div className="mt-5 sm:mt-6 flex flex-col gap-3.5 sm:gap-4">
-                    {WORKFORCE_BARS.map((bar) => (
-                      <div
-                        key={bar.label}
-                        className="grid grid-cols-[58px_1fr_50px] sm:grid-cols-[64px_1fr_54px] items-center gap-2.5 sm:gap-3"
-                      >
-                        <span className="font-inter text-sm font-medium text-[#1D1A55]">
-                          {bar.label}
-                        </span>
-                        <div className="h-5 w-full overflow-hidden rounded-full bg-[#E9E6F8]">
-                          <div
-                            className={`h-full rounded-full ${bar.color}`}
-                            style={{ width: `${bar.widthPercent}%` }}
-                          />
+                    <div className="mt-5 sm:mt-6 flex flex-col gap-3.5 sm:gap-4">
+                      {WORKFORCE_BARS.map((bar) => (
+                        <div
+                          key={bar.label}
+                          className="grid grid-cols-[58px_1fr_50px] sm:grid-cols-[64px_1fr_54px] items-center gap-2.5 sm:gap-3"
+                        >
+                          <span className="font-inter text-sm font-medium text-[#1D1A55]">
+                            {bar.label}
+                          </span>
+                          <div className="h-5 w-full overflow-hidden rounded-full bg-[#E9E6F8]">
+                            <div
+                              className={`h-full rounded-full ${bar.color}`}
+                              style={{ width: `${bar.widthPercent}%` }}
+                            />
+                          </div>
+                          <span className="text-right font-inter text-sm font-bold text-[#2F2A85]">
+                            {bar.value}
+                          </span>
                         </div>
-                        <span className="text-right font-inter text-sm font-bold text-[#2F2A85]">
-                          {bar.value}
-                        </span>
-                      </div>
-                    ))}
+                      ))}
+                    </div>
                   </div>
-                </div>
 
-                <div>
-                  <p className="font-inter text-sm leading-relaxed text-[#1D1A55]">
-                    Out of every 100 women, only 26 in cities and 40 in villages
-                    are in the workforce.
-                  </p>
-                  <p className="mt-3 font-inter text-xs text-[#5A5690]">
-                    Source: PLFS, Oct 2026
-                  </p>
-                </div>
-              </article>
+                  <div>
+                    <p className="font-inter text-sm leading-relaxed text-[#1D1A55]">
+                      Out of every 100 women, only 26 in cities and 40 in villages
+                      are in the workforce.
+                    </p>
+                    <p className="mt-3 font-inter text-xs text-[#5A5690]">
+                      Source: PLFS, Oct 2026
+                    </p>
+                  </div>
+                </article>
+              </ScrollReveal>
 
               {/* Card 2: Informal work (10x10 waffle chart) */}
-              <article className="flex flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl border border-[#2F2A85]/25 bg-white p-5 sm:p-7 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]">
-                <div>
-                  <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
-                    Informal work
-                  </h3>
+              <ScrollReveal delayMs={130} className="h-full">
+                <article className="flex h-full flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl border border-[#2F2A85]/25 bg-white p-5 sm:p-7 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]">
+                  <div>
+                    <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
+                      Informal work
+                    </h3>
 
-                  <div
-                    aria-label="82 out of 100 women are in informal jobs"
-                    className="mx-auto sm:mx-0 mt-5 grid w-fit grid-cols-10 gap-1 sm:gap-1.5"
-                  >
-                    {WAFFLE_CELLS.map((filled, idx) => (
-                      <span
-                        key={idx}
-                        className={`h-3.5 w-3.5 sm:h-4 sm:w-4 rounded-[3px] sm:rounded-[4px] ${
-                          filled ? "bg-[#2F2A85]" : "bg-[#E9E6F8]"
-                        }`}
-                      />
-                    ))}
+                    <div
+                      aria-label="82 out of 100 women are in informal jobs"
+                      className="mx-auto sm:mx-0 mt-5 grid w-fit grid-cols-10 gap-1 sm:gap-1.5"
+                    >
+                      {WAFFLE_CELLS.map((filled, idx) => (
+                        <span
+                          key={idx}
+                          className={`h-3.5 w-3.5 sm:h-4 sm:w-4 rounded-[3px] sm:rounded-[4px] ${
+                            filled ? "bg-[#2F2A85]" : "bg-[#E9E6F8]"
+                          }`}
+                        />
+                      ))}
+                    </div>
+
+                    <p className="mt-5 text-center sm:text-left font-dMSerifDisplay text-[44px] sm:text-[48px] leading-none text-[#2F2A85]">
+                      82%
+                    </p>
                   </div>
 
-                  <p className="mt-5 text-center sm:text-left font-dMSerifDisplay text-[44px] sm:text-[48px] leading-none text-[#2F2A85]">
-                    82%
-                  </p>
-                </div>
-
-                <div>
-                  <p className="font-inter text-sm leading-relaxed text-[#1D1A55]">
-                    of working women are in informal jobs: often no contract,
-                    unclear pay.
-                  </p>
-                  <p className="mt-3 font-inter text-xs text-[#5A5690]">
-                    Source: ILO, 2021
-                  </p>
-                </div>
-              </article>
+                  <div>
+                    <p className="font-inter text-sm leading-relaxed text-[#1D1A55]">
+                      of working women are in informal jobs: often no contract,
+                      unclear pay.
+                    </p>
+                    <p className="mt-3 font-inter text-xs text-[#5A5690]">
+                      Source: ILO, 2021
+                    </p>
+                  </div>
+                </article>
+              </ScrollReveal>
 
               {/* Card 3: Young rural women */}
-              <article className="flex flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl border border-[#2F2A85]/25 bg-white p-5 sm:p-7 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]">
-                <div>
-                  <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
-                    Young rural women (15–29)
-                  </h3>
+              <ScrollReveal delayMs={260} className="h-full">
+                <article className="flex h-full flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl border border-[#2F2A85]/25 bg-white p-5 sm:p-7 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]">
+                  <div>
+                    <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
+                      Young rural women (15–29)
+                    </h3>
 
-                  <div className="mt-5 flex justify-center">
-                    <DonutChart
-                      percentage={21.8}
-                      label="21.8%"
-                      size={170}
-                      strokeWidth={18}
-                      accentColor="#F5B800"
-                      labelClassName="text-[34px]"
-                    />
+                    <div className="mt-5 flex justify-center">
+                      <DonutChart
+                        percentage={21.8}
+                        label="21.8%"
+                        size={170}
+                        strokeWidth={18}
+                        accentColor="#F5B800"
+                        labelClassName="text-[34px]"
+                      />
+                    </div>
                   </div>
-                </div>
 
-                <div>
-                  <p className="font-inter text-sm leading-relaxed text-[#1D1A55]">
-                    Barely moved in a year. Younger women are being left behind.
-                  </p>
-                  <p className="mt-3 font-inter text-xs text-[#5A5690]">
-                    Source: PLFS, Jul–Sep 2026
-                  </p>
-                </div>
-              </article>
+                  <div>
+                    <p className="font-inter text-sm leading-relaxed text-[#1D1A55]">
+                      Barely moved in a year. Younger women are being left behind.
+                    </p>
+                    <p className="mt-3 font-inter text-xs text-[#5A5690]">
+                      Source: PLFS, Jul–Sep 2026
+                    </p>
+                  </div>
+                </article>
+              </ScrollReveal>
             </div>
           </div>
         </section>
@@ -564,7 +571,7 @@ export default function WhyEvenGigsPage() {
           />
 
           <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
-            <div className="flex flex-col items-center text-center">
+            <ScrollReveal className="flex flex-col items-center text-center">
               <BrandMark className="mb-3 sm:mb-3.5 h-7 w-7" />
               <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[30px] sm:text-[46px] leading-tight text-[#1D1A55]">
                 What holds women back
@@ -572,56 +579,55 @@ export default function WhyEvenGigsPage() {
               <p className="mt-2 sm:mt-2.5 font-inter text-sm sm:text-lg text-[#5A5690]">
                 Five barriers. One answer for each.
               </p>
-            </div>
+            </ScrollReveal>
 
             <div className="mt-7 sm:mt-10 grid grid-cols-1 gap-3.5 sm:gap-5 sm:grid-cols-2 lg:grid-cols-5">
-              {BARRIERS.map((item) => (
-                <article
-                  key={item.title}
-                  className="flex flex-col justify-between gap-3 sm:gap-4 rounded-2xl sm:rounded-3xl border border-[#2F2A85]/20 sm:border-[#2F2A85]/25 bg-white p-4 sm:p-5 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]"
-                >
-                  <div className="flex items-start gap-3.5 sm:block">
-                    <div className="flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-xl sm:rounded-2xl bg-[#2F2A85]">
-                      {item.icon}
+              {BARRIERS.map((item, idx) => (
+                <ScrollReveal key={item.title} delayMs={idx * 100} className="h-full">
+                  <article className="flex h-full flex-col justify-between gap-3 sm:gap-4 rounded-2xl sm:rounded-3xl border border-[#2F2A85]/20 sm:border-[#2F2A85]/25 bg-white p-4 sm:p-5 shadow-[0_12px_28px_-10px_rgba(46,41,133,0.10)]">
+                    <div className="flex items-start gap-3.5 sm:block">
+                      <div className="flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-xl sm:rounded-2xl bg-[#2F2A85]">
+                        {item.icon}
+                      </div>
+                      <div className="min-w-0">
+                        <h3 className="sm:mt-4 font-inter text-base sm:text-lg font-bold text-[#1D1A55]">
+                          {item.title}
+                        </h3>
+                        <p className="mt-0.5 sm:mt-1.5 font-inter text-[13.5px] sm:text-sm leading-relaxed text-[#5A5690]">
+                          {item.problem}
+                        </p>
+                      </div>
                     </div>
-                    <div className="min-w-0">
-                      <h3 className="sm:mt-4 font-inter text-base sm:text-lg font-bold text-[#1D1A55]">
-                        {item.title}
-                      </h3>
-                      <p className="mt-0.5 sm:mt-1.5 font-inter text-[13.5px] sm:text-sm leading-relaxed text-[#5A5690]">
-                        {item.problem}
-                      </p>
-                    </div>
-                  </div>
 
-                  <div className="flex flex-col items-center gap-2 sm:gap-3">
-                    <svg
-                      width="16"
-                      height="16"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      xmlns="http://www.w3.org/2000/svg"
-                      aria-hidden="true"
-                    >
-                      <path
-                        d="M12 5V19M6 13L12 19L18 13"
-                        stroke="#F5B800"
-                        strokeWidth="2.8"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                    </svg>
+                    <div className="flex flex-col items-center gap-2 sm:gap-3">
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M12 5V19M6 13L12 19L18 13"
+                          stroke="#F5B800"
+                          strokeWidth="2.8"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        />
+                      </svg>
 
-                    <div className="w-full rounded-xl sm:rounded-2xl bg-[#F5B800] px-3.5 py-2.5 sm:px-4 sm:py-3 text-left">
-                      <p className="font-inter text-[10px] sm:text-[11px] font-bold tracking-[0.12em] text-[#1D1A55]">
-                        EVEN GIGS
-                      </p>
-                      <p className="mt-0.5 font-inter text-[13.5px] sm:text-sm font-semibold leading-snug text-[#1D1A55]">
-                        {item.solution}
-                      </p>
+                      <div className="w-full rounded-xl sm:rounded-2xl bg-[#F5B800] px-3.5 py-2.5 sm:px-4 sm:py-3 text-left">
+                        <p className="font-inter text-[10px] sm:text-[11px] font-bold tracking-[0.12em] text-[#1D1A55]">
+                          EVEN GIGS
+                        </p>
+                        <p className="mt-0.5 font-inter text-[13.5px] sm:text-sm font-semibold leading-snug text-[#1D1A55]">
+                          {item.solution}
+                        </p>
+                      </div>
                     </div>
-                  </div>
-                </article>
+                  </article>
+                </ScrollReveal>
               ))}
             </div>
           </div>
@@ -639,7 +645,7 @@ export default function WhyEvenGigsPage() {
           />
 
           <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
-            <div className="flex flex-col items-center text-center">
+            <ScrollReveal className="flex flex-col items-center text-center">
               <BrandMark dotColor="white" className="mb-3 sm:mb-3.5 h-7 w-7" />
               <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[30px] sm:text-[46px] leading-tight text-white">
                 Where the jobs are going
@@ -647,132 +653,138 @@ export default function WhyEvenGigsPage() {
               <p className="mt-2 sm:mt-2.5 font-inter text-sm sm:text-lg text-white/85">
                 Growth is coming in the fields women are asking for.
               </p>
-            </div>
+            </ScrollReveal>
 
             <div className="mt-7 sm:mt-10 grid grid-cols-1 gap-5 sm:gap-7 lg:grid-cols-3">
               {/* Card 1: Gig & platform work */}
-              <article className="flex flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl bg-white p-5 sm:p-7">
-                <div>
-                  <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
-                    Gig and platform work
-                  </h3>
+              <ScrollReveal delayMs={0} className="h-full">
+                <article className="flex h-full flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl bg-white p-5 sm:p-7">
+                  <div>
+                    <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
+                      Gig and platform work
+                    </h3>
 
-                  <div className="mt-5 sm:mt-6 flex items-end justify-center gap-8 sm:gap-10 border-b-[3px] border-[#E9E6F8] pb-0 pt-2">
-                    <div className="flex flex-col items-center gap-2">
-                      <span className="font-dMSerifDisplay text-[24px] sm:text-[28px] leading-none text-[#2F2A85]">
-                        7.7M
-                      </span>
-                      <div className="h-12 sm:h-14 w-16 sm:w-20 rounded-t-xl bg-[#2F2A85]" />
+                    <div className="mt-5 sm:mt-6 flex items-end justify-center gap-8 sm:gap-10 border-b-[3px] border-[#E9E6F8] pb-0 pt-2">
+                      <div className="flex flex-col items-center gap-2">
+                        <span className="font-dMSerifDisplay text-[24px] sm:text-[28px] leading-none text-[#2F2A85]">
+                          7.7M
+                        </span>
+                        <div className="h-12 sm:h-14 w-16 sm:w-20 rounded-t-xl bg-[#2F2A85]" />
+                      </div>
+
+                      <div className="flex flex-col items-center gap-2">
+                        <span className="font-dMSerifDisplay text-[24px] sm:text-[28px] leading-none text-[#2F2A85]">
+                          23.5M
+                        </span>
+                        <div className="h-28 sm:h-36 w-16 sm:w-20 rounded-t-xl bg-[#F5B800]" />
+                      </div>
                     </div>
 
-                    <div className="flex flex-col items-center gap-2">
-                      <span className="font-dMSerifDisplay text-[24px] sm:text-[28px] leading-none text-[#2F2A85]">
-                        23.5M
+                    <div className="mt-2.5 flex justify-center gap-8 sm:gap-10 font-inter text-xs font-medium text-[#5A5690]">
+                      <span className="w-16 sm:w-20 text-center">2020–21</span>
+                      <span className="w-16 sm:w-20 text-center">2029–30</span>
+                    </div>
+
+                    <div className="mt-4 flex justify-center">
+                      <span className="inline-flex rounded-full bg-[#F5B800] px-4 py-1.5 font-inter text-xs sm:text-sm font-bold text-[#1D1A55]">
+                        about 3× in 10 years
                       </span>
-                      <div className="h-28 sm:h-36 w-16 sm:w-20 rounded-t-xl bg-[#F5B800]" />
                     </div>
                   </div>
 
-                  <div className="mt-2.5 flex justify-center gap-8 sm:gap-10 font-inter text-xs font-medium text-[#5A5690]">
-                    <span className="w-16 sm:w-20 text-center">2020–21</span>
-                    <span className="w-16 sm:w-20 text-center">2029–30</span>
-                  </div>
-
-                  <div className="mt-4 flex justify-center">
-                    <span className="inline-flex rounded-full bg-[#F5B800] px-4 py-1.5 font-inter text-xs sm:text-sm font-bold text-[#1D1A55]">
-                      about 3× in 10 years
-                    </span>
-                  </div>
-                </div>
-
-                <p className="font-inter text-xs text-[#5A5690]">
-                  Source: NITI Aayog projection, 2022
-                </p>
-              </article>
+                  <p className="font-inter text-xs text-[#5A5690]">
+                    Source: NITI Aayog projection, 2022
+                  </p>
+                </article>
+              </ScrollReveal>
 
               {/* Card 2: EV sector */}
-              <article className="flex flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl bg-white p-5 sm:p-7">
-                <div>
-                  <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
-                    EV sector
-                  </h3>
+              <ScrollReveal delayMs={130} className="h-full">
+                <article className="flex h-full flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl bg-white p-5 sm:p-7">
+                  <div>
+                    <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
+                      EV sector
+                    </h3>
 
-                  <div className="mt-4 sm:mt-5 flex items-center gap-3.5">
-                    <span className="flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-full bg-[#F5B800]">
-                      <svg
-                        width="22"
-                        height="22"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        xmlns="http://www.w3.org/2000/svg"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M13 2L4 14H12L11 22L20 10H12L13 2Z"
-                          stroke="#1D1A55"
-                          strokeWidth="2"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                        />
-                      </svg>
-                    </span>
-                    <p className="font-dMSerifDisplay text-[38px] sm:text-[50px] leading-none text-[#2F2A85]">
-                      30–40M
+                    <div className="mt-4 sm:mt-5 flex items-center gap-3.5">
+                      <span className="flex h-11 w-11 sm:h-12 sm:w-12 shrink-0 items-center justify-center rounded-full bg-[#F5B800]">
+                        <svg
+                          width="22"
+                          height="22"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          xmlns="http://www.w3.org/2000/svg"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M13 2L4 14H12L11 22L20 10H12L13 2Z"
+                            stroke="#1D1A55"
+                            strokeWidth="2"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                          />
+                        </svg>
+                      </span>
+                      <p className="font-dMSerifDisplay text-[38px] sm:text-[50px] leading-none text-[#2F2A85]">
+                        30–40M
+                      </p>
+                    </div>
+
+                    <p className="mt-3 font-inter text-base font-medium text-[#1D1A55]">
+                      jobs expected by 2030
                     </p>
+
+                    <div className="mt-5">
+                      <div className="relative h-6 w-full overflow-hidden rounded-full bg-[#E9E6F8]">
+                        <div className="absolute left-[60%] top-0 h-full w-[20%] rounded-full bg-[#F5B800]" />
+                      </div>
+                      <div className="mt-2 flex justify-between font-inter text-xs text-[#5A5690]">
+                        <span>0</span>
+                        <span>50M</span>
+                      </div>
+                    </div>
+
+                    <span className="mt-4 inline-flex rounded-full border-[1.5px] border-[#F5B800] bg-[#FAF5EB] px-4 py-1.5 font-inter text-xs sm:text-sm font-bold text-[#1D1A55]">
+                      Hiring up 15–20% a year
+                    </span>
                   </div>
 
-                  <p className="mt-3 font-inter text-base font-medium text-[#1D1A55]">
-                    jobs expected by 2030
+                  <p className="font-inter text-xs text-[#5A5690]">
+                    Source: Adecco India, 2026. Other estimates are lower.
                   </p>
-
-                  <div className="mt-5">
-                    <div className="relative h-6 w-full overflow-hidden rounded-full bg-[#E9E6F8]">
-                      <div className="absolute left-[60%] top-0 h-full w-[20%] rounded-full bg-[#F5B800]" />
-                    </div>
-                    <div className="mt-2 flex justify-between font-inter text-xs text-[#5A5690]">
-                      <span>0</span>
-                      <span>50M</span>
-                    </div>
-                  </div>
-
-                  <span className="mt-4 inline-flex rounded-full border-[1.5px] border-[#F5B800] bg-[#FAF5EB] px-4 py-1.5 font-inter text-xs sm:text-sm font-bold text-[#1D1A55]">
-                    Hiring up 15–20% a year
-                  </span>
-                </div>
-
-                <p className="font-inter text-xs text-[#5A5690]">
-                  Source: Adecco India, 2026. Other estimates are lower.
-                </p>
-              </article>
+                </article>
+              </ScrollReveal>
 
               {/* Card 3: Women in EV and solar */}
-              <article className="flex flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl bg-white p-5 sm:p-7">
-                <div>
-                  <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
-                    Women in EV and solar
-                  </h3>
+              <ScrollReveal delayMs={260} className="h-full">
+                <article className="flex h-full flex-col justify-between gap-5 rounded-2xl sm:rounded-3xl bg-white p-5 sm:p-7">
+                  <div>
+                    <h3 className="font-inter text-lg font-bold text-[#1D1A55]">
+                      Women in EV and solar
+                    </h3>
 
-                  <div className="mt-5 flex justify-center">
-                    <DonutChart
-                      percentage={13}
-                      label="11–15%"
-                      size={170}
-                      strokeWidth={18}
-                      accentColor="#F5B800"
-                      labelClassName="text-[32px]"
-                    />
+                    <div className="mt-5 flex justify-center">
+                      <DonutChart
+                        percentage={13}
+                        label="11–15%"
+                        size={170}
+                        strokeWidth={18}
+                        accentColor="#F5B800"
+                        labelClassName="text-[32px]"
+                      />
+                    </div>
                   </div>
-                </div>
 
-                <div>
-                  <p className="font-inter text-sm leading-relaxed text-[#1D1A55]">
-                    of the workforce are women today. Plenty of room to grow.
-                  </p>
-                  <p className="mt-3 font-inter text-xs text-[#5A5690]">
-                    Source: NSDC–GIZ, citing IEA 2019
-                  </p>
-                </div>
-              </article>
+                  <div>
+                    <p className="font-inter text-sm leading-relaxed text-[#1D1A55]">
+                      of the workforce are women today. Plenty of room to grow.
+                    </p>
+                    <p className="mt-3 font-inter text-xs text-[#5A5690]">
+                      Source: NSDC–GIZ, citing IEA 2019
+                    </p>
+                  </div>
+                </article>
+              </ScrollReveal>
             </div>
           </div>
         </section>
@@ -791,7 +803,10 @@ export default function WhyEvenGigsPage() {
             <div className="h-8 w-72 rounded-full bg-white/15" />
           </div>
 
-          <div className="relative mx-auto flex max-w-5xl flex-col items-center px-5 sm:px-6 text-center">
+          <ScrollReveal
+            delayMs={80}
+            className="relative mx-auto flex max-w-5xl flex-col items-center px-5 sm:px-6 text-center"
+          >
             <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[28px] sm:text-[42px] lg:text-[48px] leading-tight text-white">
               Work on equal terms starts here.
             </h2>
@@ -806,7 +821,7 @@ export default function WhyEvenGigsPage() {
             >
               Download the app
             </Link>
-          </div>
+          </ScrollReveal>
         </section>
       </main>
 

@@ -1,4 +1,5 @@
 import { BrandMark } from "./BrandMark";
+import ScrollReveal from "./ScrollReveal";
 
 type PillVariant = "cream" | "gold" | "indigo";
 
@@ -59,17 +60,19 @@ export default function WhatYouWillFind() {
       />
 
       <div className="relative mx-auto flex w-full max-w-5xl flex-col items-center px-5 sm:px-8 text-center">
-        <BrandMark className="mb-2.5 sm:mb-4 h-7 w-7" />
+        <ScrollReveal className="flex flex-col items-center">
+          <BrandMark className="mb-2.5 sm:mb-4 h-7 w-7" />
 
-        <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[28px] sm:text-[42px] lg:text-[46px] leading-tight text-[#1D1A55]">
-          What you will find
-        </h2>
+          <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[28px] sm:text-[42px] lg:text-[46px] leading-tight text-[#1D1A55]">
+            What you will find
+          </h2>
 
-        <p className="mt-2 sm:mt-3 font-inter text-sm sm:text-lg text-[#5A5690]">
-          Real jobs in the fields women are asking for:
-        </p>
+          <p className="mt-2 sm:mt-3 font-inter text-sm sm:text-lg text-[#5A5690]">
+            Real jobs in the fields women are asking for:
+          </p>
+        </ScrollReveal>
 
-        <div className="mt-6 sm:mt-9 flex w-full flex-wrap sm:flex-col items-center justify-center gap-2.5 sm:gap-4">
+        <ScrollReveal delayMs={160} className="mt-6 sm:mt-9 flex w-full flex-wrap sm:flex-col items-center justify-center gap-2.5 sm:gap-4">
           <div className="contents sm:flex sm:flex-wrap sm:items-center sm:justify-center sm:gap-4">
             {ROW_ONE_CATEGORIES.map((category) => (
               <CategoryChip
@@ -89,7 +92,7 @@ export default function WhatYouWillFind() {
               />
             ))}
           </div>
-        </div>
+        </ScrollReveal>
       </div>
     </section>
   );

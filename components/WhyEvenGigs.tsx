@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { BrandMark } from "./BrandMark";
+import ScrollReveal from "./ScrollReveal";
 
 interface FeatureItem {
   title: string;
@@ -173,32 +174,35 @@ export default function WhyEvenGigs() {
   return (
     <section id="why-even-gigs" className="w-full bg-white py-9 sm:pt-10 sm:pb-16">
       <div className="mx-auto max-w-6xl px-5 sm:px-6">
-        <div className="flex flex-col items-center text-center">
+        <ScrollReveal className="flex flex-col items-center text-center">
           <BrandMark className="mb-2.5 sm:mb-3.5 h-7 w-7" />
           <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[28px] sm:text-[42px] leading-tight text-[#1D1A55]">
             Why Even Gigs
           </h2>
-        </div>
+        </ScrollReveal>
 
         <div className="mt-6 sm:mt-10 flex flex-wrap justify-center gap-3.5 sm:gap-5">
-          {FEATURES.map((feature) => (
-            <article
+          {FEATURES.map((feature, index) => (
+            <ScrollReveal
               key={feature.title}
-              className="flex w-full items-start gap-3.5 sm:gap-4 rounded-2xl border border-[#2F2A85]/12 bg-[#FDFCFE] sm:bg-white p-4 sm:p-5 shadow-[0_8px_24px_-10px_rgba(47,42,133,0.14)] md:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.85rem)]"
+              delayMs={index * 110}
+              className="flex w-full md:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.85rem)]"
             >
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#2F2A85]">
-                {feature.icon}
-              </div>
+              <article className="flex w-full items-start gap-3.5 sm:gap-4 rounded-2xl border border-[#2F2A85]/12 bg-[#FDFCFE] sm:bg-white p-4 sm:p-5 shadow-[0_8px_24px_-10px_rgba(47,42,133,0.14)]">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#2F2A85]">
+                  {feature.icon}
+                </div>
 
-              <div className="min-w-0 text-left">
-                <h3 className="font-inter text-[15.5px] sm:text-base font-semibold text-[#1D1A55]">
-                  {feature.title}
-                </h3>
-                <p className="mt-1 font-inter text-[13.5px] sm:text-sm leading-relaxed text-[#5A5690]">
-                  {feature.description}
-                </p>
-              </div>
-            </article>
+                <div className="min-w-0 text-left">
+                  <h3 className="font-inter text-[15.5px] sm:text-base font-semibold text-[#1D1A55]">
+                    {feature.title}
+                  </h3>
+                  <p className="mt-1 font-inter text-[13.5px] sm:text-sm leading-relaxed text-[#5A5690]">
+                    {feature.description}
+                  </p>
+                </div>
+              </article>
+            </ScrollReveal>
           ))}
         </div>
       </div>

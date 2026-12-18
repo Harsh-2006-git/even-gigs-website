@@ -1,4 +1,5 @@
 import { BrandMark } from "./BrandMark";
+import ScrollReveal from "./ScrollReveal";
 
 export default function CtaBanners() {
   return (
@@ -25,7 +26,10 @@ export default function CtaBanners() {
           className="pointer-events-none hidden sm:block absolute right-[13%] bottom-14 h-3.5 w-3.5 rounded-full bg-[#2F2A85]"
         />
 
-        <div className="relative mx-auto flex max-w-5xl flex-col items-center px-5 sm:px-6 text-center">
+        <ScrollReveal
+          delayMs={80}
+          className="relative mx-auto flex max-w-5xl flex-col items-center px-5 sm:px-6 text-center"
+        >
           <BrandMark dotColor="white" className="mb-2.5 sm:mb-3 h-7 w-7" />
 
           <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[27px] sm:text-[38px] lg:text-[42px] leading-[1.18] text-[#1D1A55]">
@@ -44,7 +48,7 @@ export default function CtaBanners() {
           >
             Post a job
           </a>
-        </div>
+        </ScrollReveal>
       </section>
 
       {/* Candidate App Download CTA */}
@@ -64,7 +68,10 @@ export default function CtaBanners() {
           <div className="h-7 w-72 rounded-full bg-white/15" />
         </div>
 
-        <div className="relative mx-auto flex max-w-5xl flex-col items-center px-5 sm:px-6 text-center">
+        <ScrollReveal
+          delayMs={80}
+          className="relative mx-auto flex max-w-5xl flex-col items-center px-5 sm:px-6 text-center"
+        >
           <h2 className="font-dMSerifDisplay font-bold sm:font-normal text-[27px] sm:text-[38px] lg:text-[42px] leading-[1.18] text-white">
             Your next job could be a few streets away.
           </h2>
@@ -79,7 +86,7 @@ export default function CtaBanners() {
           >
             Download the app
           </a>
-        </div>
+        </ScrollReveal>
       </section>
     </>
   );
